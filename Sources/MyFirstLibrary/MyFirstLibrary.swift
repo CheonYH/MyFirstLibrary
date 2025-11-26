@@ -14,7 +14,7 @@ public struct Person {
     }
 }
 
-extension Date {
+public extension Date {
     var year: Int {
         return Calendar.current.component(.year, from: Date())
     }
