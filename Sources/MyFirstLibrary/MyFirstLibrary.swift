@@ -8,7 +8,7 @@ public struct Person {
     public let name: String
     public let age: Int
 
-    init(name: String, age: Int) {
+    public init(name: String, age: Int) {
         self.name = name
         self.age = age
     }
